@@ -1,0 +1,25 @@
+{
+  "repo": "sharpai-image-video-enhancer-windows-full-setup",
+  "product": "SharpAI",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-19",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "sharpai",
+    "sharpai-windows",
+    "video-enhance",
+    "image-enhance",
+    "media-ai",
+    "ai-desktop",
+    "llm-tools",
+    "windows-tools",
+    "desktop-package",
+    "windows-11"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Sharpai Image Video Enhancer Windows Setup",
+  "preview_image": "banner.png"
+}
